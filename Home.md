@@ -14,7 +14,33 @@ En los pantallazos en los que se presenten estos problemas es muy difícil reali
 
 ## Sobre ResembleJS
 ### ¿Qué información puedo obtener de una imagen al usar resembleJS y que significado tiene cada uno de los componentes de la respuesta?.
+Para comparar una imagen usando resembleJS se hace uso del método resemble(file) y lo que devuelve el método es:
+
+* Los valores RGB de la imagen
+* El brillo de la imagen
+
+Estos valores son entregados en un formato JSON asi:
+
+    {
+	  red: 255,
+	  green: 255,
+	  blue: 255,
+	  brightness: 255
+    }
+
 ### ¿Qué información puedo obtener al comparar dos imágenes?
+
+Para comparar dos imágenes se hace uso del método: resemble(file).compareTo(file2) y este método devuelve la información de la comparación en un formato JSON así:
+
+    {
+	  misMatchPercentage : 100, // %
+	  isSameDimensions: true, // or false
+	  dimensionDifference: { width: 0, height: -1 }, // defined if dimensions are not the same
+	  getImageDataUrl: function(){}
+    }
+
+Así como también una tercer imagen que contiene resaltadas en fucsia las áreas que son diferentes entre las dos imágenes.
+
 ### ¿Qué opciones se pueden seleccionar al realizar la comparación?
 
 ## Bitácora de funcionamiento
