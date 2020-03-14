@@ -42,5 +42,13 @@ Para comparar dos imágenes se hace uso del método: resemble(file).compareTo(fi
 Así como también una tercer imagen que contiene resaltadas en fucsia las áreas que son diferentes entre las dos imágenes.
 
 ### ¿Qué opciones se pueden seleccionar al realizar la comparación?
+Las opciones que se pueden seleccionar al realizar la comparación son:
+* scaleToSameSize(): iguala el tamaño de las dos imágenes
+* ignoreNothing(): ignorar nada
+* ignoreColors(): ignorar colores
+* ignoreAlpha(): ignorar alpha
+* ignoreAntialiasing(): ignorar antialias
+* También mediante fronteras de cajas en las imágenes es posible especificar solo el área que se quiere comparar o el área que se quiere excluir de la comparación.
+* También es posible excluir un color de la comparación de las imágenes, así, cualquier píxel que cumpla con ese color será excluido.
 
 ## Bitácora de funcionamiento
