@@ -1,5 +1,3 @@
-Welcome to the Taller6-Visual-Regression-Testing wiki!
-
 # Resolución de preguntas
 
 ## Sobre Cypress
