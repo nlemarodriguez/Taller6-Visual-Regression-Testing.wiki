@@ -51,8 +51,4 @@ Las opciones que se pueden seleccionar al realizar la comparación son:
 
 ## Bitácora de funcionamiento
 ### Demostración 1:
-[[bitacora.gif]]
-
-
-### Demostración 2 (más lenta y se puede apreciar más detalle):
-[[bitacora2.gif]]
+[[bitacora1.gif]]
