@@ -50,4 +50,9 @@ Las opciones que se pueden seleccionar al realizar la comparación son:
 * También es posible excluir un color de la comparación de las imágenes, así, cualquier píxel que cumpla con ese color será excluido.
 
 ## Bitácora de funcionamiento
+### Demostración 1:
 [[bitacora.gif]]
+
+
+### Demostración 2 (más lenta y se puede apreciar más detalle):
+[[bitacora2.gif]]
